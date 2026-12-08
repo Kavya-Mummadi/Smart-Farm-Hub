@@ -1,0 +1,13 @@
+project_id = "sfjudftvagtmfuicoorq"
+
+[functions.detect-disease]
+verify_jwt = false
+
+[functions.farm-assistant]
+verify_jwt = false
+
+[functions.weather]
+verify_jwt = false
+
+[functions.soil-recommendation]
+verify_jwt = false
